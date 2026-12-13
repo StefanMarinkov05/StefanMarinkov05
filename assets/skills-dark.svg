@@ -8,7 +8,7 @@
 <text x="50" y="91" class="d">REST APIs, SQL, transactions and locking</text>
 <rect x="482" y="26" width="4" height="66" rx="2" fill="#3fb950"/>
 <text x="500" y="46" class="t">QA and testing</text>
-<text x="500" y="70" class="d">unit to system tests, Playwright, load tests</text>
+<text x="500" y="70" class="d">unit to system tests, Playwright, volume tests</text>
 <text x="500" y="91" class="d">accessibility audits, a regression test per fix</text>
 <rect x="32" y="118" width="4" height="66" rx="2" fill="#f85149"/>
 <text x="50" y="138" class="t">Security</text>

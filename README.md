@@ -1,63 +1,42 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg" />
-  <img src="assets/skills-light.svg" alt="Back-end: C#, ASP.NET Core, PHP, Laravel, Python, REST, SQL. QA and testing: unit to system tests, Playwright, load tests, accessibility audits. Security: authorization flaws, injection, CTF, binary exploitation. AI engineering: Claude Code skills, hooks, MCP, prompt-injection defence, LLM evaluation." width="100%" />
+  <img src="assets/skills-light.svg" alt="Back-end: C#, ASP.NET Core, PHP, Laravel, Python, REST, SQL. QA and testing: unit to system tests, Playwright, volume tests, accessibility audits. Security: authorization flaws, injection, CTF, binary exploitation. AI engineering: Claude Code skills, hooks, MCP, prompt-injection defence, LLM evaluation." width="100%" />
 </picture>
 
-## 🚀 Projects
+CS student at Saarland University. AI agents, C#/.NET, PHP/Laravel.
 
-<details open>
-<summary><b>🛡️ <a href="https://github.com/StefanMarinkov05/injection-guard">injection-guard</a></b> | stops hidden instructions in files and web pages from taking over AI agents</summary>
-<br>
+## Projects
 
-- Scanner for PDF, Office, HTML, email and images, plus hooks for Claude Code
-- Tested on 60 attacks, each with a harmless twin, over 410 real agent runs
-- 495 tests in CI and a 20-page paper
+### [injection-guard](https://github.com/StefanMarinkov05/injection-guard)
+Research on prompt injection + Claude Code plugin that blocks it
+- 13 models tested (Claude, DeepSeek), 1,259 Claude runs
+- Fake checksum fooled Claude 5.5 in 9/9 runs, 0/9 with the plugin
+- 519 tests, CI, paper
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-495-2EA44F?style=flat-square)
-</details>
+### [Genesis](https://github.com/StefanMarinkov05/genesis_v6-lite)
+Custom agent harness on top of Claude that builds ASP.NET Core apps
+- LLM turns a description into a JSON spec
+- Harness runs a deterministic generator that extends Microsoft's scaffolder
+- Build, run and page checks, errors go back to the LLM to repair the spec
+- 191 tests, CI, desktop app
 
-<details>
-<summary><b>⚙️ <a href="https://github.com/StefanMarinkov05/genesis_v6-lite">Genesis</a></b> | JSON spec in, working ASP.NET Core app out</summary>
-<br>
+### [Amazoff](https://github.com/StefanMarinkov05/Amazoff-PHP)
+Laravel online shop, internship project, team of 2
+- My part: core business logic (61 of 65 Action classes), Stripe, CI/CD, agent setup, docs, QA
+- Race conditions handled in stock, coupons, carts, orders, payments and refunds, 43 concurrency tests
+- QA: static analysis, UI/UX, accessibility, security, failure tests
+- ~1,290 tests, tested with 100k products and 5M images
+- 25 ADRs, deployed on Railway
 
-- Generates models, database, login and roles, pages and seed data
-- Same spec, same app every time: the code comes from my generator, not from an AI model
-- Boots the app and checks every page before it says done; 191 tests, Electron desktop app
+### [Claude Code skills](https://github.com/StefanMarinkov05/claude-config-public)
+33 skills from my own projects, good and bad practices
+- Code review, testing, security, databases, concurrency, planning
+- Hooks: block `.env` reads, warn before editing merged migrations
+- Partly based on [Matt Pocock's](https://github.com/mattpocock) work
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tests](https://img.shields.io/badge/tests-191-2EA44F?style=flat-square)
-</details>
+**More:** [restaurant simulator](https://github.com/StefanMarinkov05/restaurant-simulation) (Kotlin, 840 tests) · [.NET store](https://github.com/StefanMarinkov05/E-commerce) (C#, SQL Server)
 
-<details>
-<summary><b>🛒 <a href="https://github.com/StefanMarinkov05/Amazoff-PHP">Amazoff</a></b> | Laravel online shop from my internship at Lumen101</summary>
-<br>
-
-- Two buyers can't take the last item: database locking on stock, coupons and orders
-- Stripe payments that never charge twice
-- Found and fixed an authorization bug, with a test for each fix
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white) ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-</details>
-
-<details>
-<summary><b>🤖 <a href="https://github.com/StefanMarinkov05/claude-config-public">My Claude Code setup</a></b> | the skills and hooks I code with every day</summary>
-<br>
-
-- Skills and rules that make the agent follow the project's decisions
-- A hook that blocks the agent from reading `.env` files
-
-![Shell](https://img.shields.io/badge/Shell-121011?style=flat-square&logo=gnubash&logoColor=white) ![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
-</details>
-
-<details>
-<summary><b>🏬 <a href="https://github.com/StefanMarinkov05/E-commerce">.NET E-Commerce Store</a></b> | my SoftUni diploma project</summary>
-<br>
-
-- Online store with clean architecture, ASP.NET Core and SQL Server
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-</details>
-
-## 📊 Languages
+## Languages
 
 <div align="center">
 <picture>
@@ -66,7 +45,7 @@
 </picture>
 </div>
 
-## 🎮 Activity
+## Activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://profile-game.stefanmarinkov.workers.dev/?theme=dark" />

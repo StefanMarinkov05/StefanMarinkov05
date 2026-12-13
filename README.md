@@ -10,7 +10,7 @@
 <br>
 
 - 13 models tested (Claude, DeepSeek), 1,259 Claude runs
-- Fake checksum fooled Claude 5.5 in 9/9 runs, 0/9 with the plugin
+- Fake checksum fooled Claude 5.5 family in 9/9 runs, 0/9 with the plugin
 - 519 tests, CI, paper
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-519-2EA44F?style=flat-square)

@@ -66,7 +66,7 @@
 <summary><b>🏬 <a href="https://github.com/StefanMarinkov05/E-commerce">.NET E-Commerce Store</a></b> | my SoftUni diploma project</summary>
 <br>
 
-- Online store with clean architecture, ASP.NET Core and SQL Server
+- Online store with layered architecture, ASP.NET Core and SQL Server
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 </details>

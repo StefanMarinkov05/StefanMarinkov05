@@ -22,7 +22,8 @@ Everything here is public, including this file. Never add private repo names, ke
 
 - One `<details>` dropdown per project. Only the first has `open`.
 - Summary line: icon, linked name, `|`, one short description.
-- Inside: 2 to 5 bullets, then the `📂 **Repo:**` link, then badges. Keep the blank line after `<br>`, or the Markdown inside breaks.
+- The repo link is only on the project name. Don't add a second one.
+- Inside: 1 to 5 bullets, then badges. Keep the blank line after `<br>`, or the Markdown inside breaks.
 - Order: injection-guard, Genesis, Amazoff, Claude Code skills, then the rest.
 - Short facts, plain words. No prose, no slogans, no em dashes.
 - Every number comes from the project's repo. Check it again before you change it:

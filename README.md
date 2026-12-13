@@ -3,8 +3,6 @@
   <img src="assets/skills-light.svg" alt="Back-end: C#, ASP.NET Core, PHP, Laravel, Python, REST, SQL. QA and testing: unit to system tests, Playwright, volume tests, accessibility audits. Security: authorization flaws, injection, CTF, binary exploitation. AI engineering: Claude Code skills, hooks, MCP, prompt-injection defence, LLM evaluation." width="100%" />
 </picture>
 
-CS student at Saarland University. AI agents, C#/.NET, PHP/Laravel.
-
 ## 🚀 Projects
 
 <details open>

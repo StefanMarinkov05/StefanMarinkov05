@@ -30,7 +30,7 @@ Everything here is public, including this file. Never add private repo names, ke
 
 | Number | Where to check |
 |---|---|
-| injection-guard models, runs, checksum result | `docs/research/build/paper.pdf`, `docs/research/data/runs.json` |
+| injection-guard models, runs, checksum and package results | `docs/research/build/paper.pdf`, `docs/research/data/runs.json`, `models56.json`, `stats.json` |
 | injection-guard tests | `docs/test_results.json` |
 | Genesis tests | `dotnet test` in the repo |
 | Amazoff tests | count `it(`, `test(` and `function test_` in `src/tests` |

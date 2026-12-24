@@ -9,11 +9,12 @@
 <summary><b>🛡️ <a href="https://github.com/StefanMarinkov05/injection-guard">injection-guard</a></b> | research on prompt injection + Claude Code plugin that blocks it</summary>
 <br>
 
-- 13 models tested (Claude, DeepSeek), 1,259 Claude runs
-- Fake checksum fooled Claude 5.5 family in 9/9 runs, 0/9 with the plugin
-- 519 tests, CI, paper
+- 23 models tested (Claude, GPT, DeepSeek), 5,900+ runs
+- Fake checksum fooled Claude 5.5 and 5.6 in 19/19 runs, 0/19 with the plugin
+- Fake package notice fooled Claude 5.6 in 8/20 runs, 0/20 with the plugin
+- 522 tests, CI, paper
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-519-2EA44F?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Tests](https://img.shields.io/badge/tests-522-2EA44F?style=flat-square)
 </details>
 
 <details>
